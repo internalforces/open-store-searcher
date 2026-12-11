@@ -7,6 +7,20 @@ Harness Version: 1.1
 
 # Current Session — open-store-searcher
 
+## TASK-009 full public file verification — 2026-12-11
+
+All 730 files totaling 691,265,307 bytes matched the November 7 candidate by length and SHA-256.
+The reconstructed inventory matched the run-bound digest before the full public readback.
+The descriptor matched before and after the check. The [verification report](../reports/verification-2026-12-11-task-009-publication.md)
+records the receipt identities. Recovery still needs the original Pages tar.
+The December 11 repack matched the original tar length with a different SHA-256. A local
+archive round trip matched all 730 restored files and the complete deployed identity. See the
+[reproduction evidence](../reports/verification-2026-12-11-task-009-publication.md#original-tar-reproduction-and-local-restore--december-11).
+The user selected recovery with the exact historical tar. A search on the connected Windows
+desktop found no original ZIP or tar candidate. The [desktop search](../reports/verification-2026-12-11-task-009-publication.md#search-for-the-original-on-the-windows-desktop)
+records the search scope and ZIP digests for identifying a copy in another location.
+TASK-009 remains active and TASK-010's 30-day interval is pending.
+
 ## Documentation reconciliation — 2026-11-08
 
 Reconciled the documentation against merged PR #46 at `5fa1f77`. The

@@ -7,6 +7,13 @@ Harness Version: 1.1
 
 # Known Issues — open-store-searcher
 
+## November 7 Pages tar unavailable for recovery — 2026-12-11
+
+The candidate and metadata artifacts have expired. The inventory was recovered and all public
+files matched. The original 691,834,880-byte tar remains missing from the locations searched,
+blocking AC-009-5 backup preparation. The [verification report](../reports/verification-2026-12-11-task-009-publication.md)
+records its exact SHA-256 and the evidence retained locally.
+
 ## First public browser load failed once — 2026-11-07
 
 After successful Pages run `42342079496`, the public shell opened in desktop Chrome but the

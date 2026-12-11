@@ -9,16 +9,17 @@ Harness Version: 1.1
 
 ## TASK-009 first Pages deployment — 2026-11-07
 
-TASK-009 is the sole active task. The first protected Pages deployment and sampled public
-verification are recorded in the [deployment runbook](../docs/deployment.md) and the
-[session evidence](../memory/session.md#task-009-first-pages-publication-verified--2026-11-07).
+TASK-009 is the sole active task. The [deployment runbook](../docs/deployment.md) records the
+first protected publication and the [December 11 readback](../reports/verification-2026-12-11-task-009-publication.md)
+records the full inventory comparison.
 
-- [ ] Compare every public file with the exact deployed inventory by length and SHA-256 (AC-009-4).
-- [ ] Obtain separate approval for the durable backup, verify the downloaded assets, and adopt the exact registry entry (AC-009-5).
-- [ ] Obtain separate approval for the hosted restore exercise after the original Actions artifact expires, then verify the public files and deployment history (AC-009-5).
+- [x] Compare every public file with the exact deployed inventory by length and SHA-256 (AC-009-4). All 730 files matched on December 11.
+- [ ] **Blocked on the original archive (AC-009-5).** Obtain a saved file or backup location. Check a candidate ZIP or raw tar against the [November 7 fingerprints](../reports/verification-2026-12-11-task-009-publication.md). For a matching ZIP, also verify the enclosed tar's length and SHA-256 before preparing the backup.
+- [ ] Prepare the backup from the verified original tar and reconcile the public files and successful deployment history. Obtain separate approval for the exact Release assets, then redownload all three by asset ID and verify them (AC-009-5).
+- [ ] Obtain approval to adopt the verified registry entry through protected main. Obtain separate approval for the hosted restore, then verify every public file and the new deployment history (AC-009-5).
 
 See the [acceptance evidence](../docs/prd-traceability.md#task-009-first-protected-publication-evidence--2026-11-07).
-TASK-010 follows sequentially and requires an actual 30-day reliability interval. TASK-028 remains
+After TASK-009 acceptance, start TASK-010 and record 30 days of actual refresh outcomes (AC-010-5). TASK-028 remains
 paused and TASK-021 remains gated.
 
 Earlier task checkpoints below describe the evidence and open gates at their respective dates.
