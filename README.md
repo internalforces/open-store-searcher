@@ -50,7 +50,8 @@ structure.
 - The browser search, uncertainty UI, accessibility flow, compact data reader, validation pipeline,
   and guarded GitHub Actions publication path are implemented and tested.
 - The first protected Pages deployment succeeded on 2026-11-07 with 2,951,024 records.
-- Complete public-file verification and the durable backup and recovery exercise remain open.
+- On 2026-12-11, all 730 public files matched the deployed inventory by size and SHA-256.
+- Durable backup and hosted recovery are waiting for the original November 7 Pages tar.
 - Routine refresh and its 30-day operational reliability check remain pending.
 
 The detailed operator sequence and open gates are in [Deployment and recovery](docs/deployment.md).

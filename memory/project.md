@@ -7,6 +7,13 @@ Harness Version: 1.1
 
 # Project: open-store-searcher
 
+## Public file verification — 2026-12-11
+
+All 730 files on the public site matched the November 7 deployment inventory by length and
+SHA-256. The [verification report](../reports/verification-2026-12-11-task-009-publication.md)
+records the recovered inventory and the outstanding original-tar requirement for durable backup.
+TASK-009 remains active for recovery.
+
 ## First GitHub Pages deployment — 2026-11-07
 
 The first protected Pages deployment used the retained Seoul snapshot collected on October 16.

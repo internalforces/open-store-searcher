@@ -11,8 +11,8 @@ Harness Version: 1.1
 
 | Requirement | Verified evidence | Remaining acceptance |
 |---|---|---|
-| FR-13 / AC-009-4 / II-10 | [Run 42342079496](https://github.com/internalforces/open-store-searcher/actions/runs/42342079496) records human approval and deployment of the exact current-main candidate. The descriptor, manifest, baseline, dictionary, and one evidence block matched their expected lengths and hashes. | Compare the full public inventory against the deployed candidate. |
-| AC-009-5 / II-10 | The first successful deployment supplies the candidate and run identities for recovery work. | Verify the durable backup by redownload, adopt the exact registry entry, and exercise hosted recovery after the original artifact expires. |
+| FR-13 / AC-009-4 / II-10 | [Run 42342079496](https://github.com/internalforces/open-store-searcher/actions/runs/42342079496) records human approval and deployment of the exact current-main candidate. The [December 11 readback](../reports/verification-2026-12-11-task-009-publication.md) matched all 730 public files to the run-bound inventory, with identical descriptor reads before and after. | Public file comparison complete. Recovery is tracked below. |
+| AC-009-5 / II-10 | The deployed tar's digest is recorded. A local repack restored all 730 files with a different tar digest. | Obtain the original tar, verify the durable backup by redownload, adopt the exact registry entry, and verify the protected hosted restore. |
 | FR-08 / FR-12 / FR-14 | The public descriptor preserved the collection date, null source coverage, and both warning codes. | — |
 | FR-02 / FR-07 / FR-08 | One desktop Chrome session passed fixed name, candidate detail, and empty-result smoke checks after a data-load retry. | — |
 

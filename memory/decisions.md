@@ -7,6 +7,13 @@ Harness Version: 1.1
 
 # Decision Log — open-store-searcher
 
+## TASK-009 recovery will use the original deployed tar — 2026-12-11
+
+The project lead selected the original-tar recovery path for the November 7 deployment.
+Accept a candidate only after its raw length and SHA-256 match the deployed run.
+The local repack provides file-level recovery evidence. Durable backup and registry
+adoption require the original tar under the [backup contract](../publication/README.md#durable-authority-and-promotion-sequence).
+
 ## PR42 leased scratch reuse — 2026-10-28
 
 The first hosted allocation correction still fails address latency. Reuse cleared scratch

@@ -9,7 +9,7 @@ Harness Version: 1.1
 
 ## Current Execution Order
 
-1. Keep [TASK-009](active.md) active for complete public verification, durable backup, and recovery after the first deployment.
+1. Continue [TASK-009](active.md) by recovering the original November 7 Pages tar. The full public file comparison passed. Durable backup, registry adoption and hosted restoration remain open.
 2. Start TASK-010 after TASK-009 acceptance and preserve its actual 30-day reliability gate.
 3. Keep TASK-028 paused with its retained acceptance gaps. TASK-021 remains gated by release prerequisites.
 

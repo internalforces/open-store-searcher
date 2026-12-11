@@ -16,8 +16,9 @@ collected on 2026-10-16 with 2,951,024 records and unverified source coverage. T
 descriptor, manifest, baseline, dictionary and one evidence block match the expected hashes.
 Desktop Chrome completed data loading on retry with zero excluded records and passed the fixed
 name, candidate detail and empty-result smoke checks. The first load failure is recorded in the
-[session record](../memory/session.md). Full public inventory comparison, durable backup and
-restoration acceptance remain open.
+[session record](../memory/session.md). On December 11, all 730 public files matched the exact
+November 7 inventory by length and SHA-256. The [full readback](../reports/verification-2026-12-11-task-009-publication.md)
+records the evidence. Durable backup and restoration acceptance remain open.
 
 After account reauthentication, GitHub readback confirmed `PAGES_PUBLICATION_ENABLED=false`
 and `PAGES_SCHEDULE_ENABLED` unset. Keep routine refresh disabled while TASK-009 verification
@@ -119,8 +120,8 @@ and authority, not retention of the old run. Verify complete public equality plu
 successful deployment record afterward; reset flags and keep schedule off. Re-register the last
 successful complete verified publication before permitting another publication.
 
-The November 7 run records successful protected deployment and sampled public equality.
-Complete public equality, durable backup and hosted restoration remain open under TASK-009.
+The November 7 run records successful protected deployment. The December 11 readback verified
+complete public file equality. The original Pages tar is still needed for durable backup and hosted restoration.
 TASK-010 tracks actual 30-day reliability after TASK-009 acceptance.
 
 ## Pre-publication checkpoints
